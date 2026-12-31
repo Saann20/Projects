@@ -244,4 +244,4 @@ async def process_chat_stream(
         try:
             embed_and_store_memory(db, user.id, mem)
         except Exception:
-            pass  # Don't fail the chat due to indexing errors
+            pass  
